@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "afkfishing",
+  "version": "${version}",
+  "name": "AFK Fishing",
+  "description": "Client-side automatic fishing with random delays.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.afkfishing.AfkFishingClient"] },
+  "mixins": ["afkfishing.mixins.json"],
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
